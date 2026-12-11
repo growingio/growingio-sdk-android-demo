@@ -28,7 +28,7 @@ lottie = "6.0.0"
 markwon = "4.6.2"
 
 # growingio
-growingio = "4.5.3"
+growingio = "jitpack-v4.8.0-1210"
 growingioPlugin = "4.5.2"
 
 pluginGradle = "8.10.0" #"7.4.2"
@@ -61,31 +61,31 @@ spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
 
 # [growingio]
 # growingio autotrack bom platform
-growingio-autotracker-bom = { module = "com.growingio.android:autotracker-bom", version.ref = "growingio" }
+growingio-autotracker-bom = { module = "com.github.growingio.growingio-sdk-android-autotracker:autotracker-bom", version.ref = "growingio" }
 # sdk
-growingio-tracker = { module = "com.growingio.android:tracker", version.ref = "growingio" }
-growingio-autotracker = { module = "com.growingio.android:autotracker", version.ref = "growingio" }
-growingio-tracker-core = { module = "com.growingio.android:tracker-core", version.ref = "growingio" }
-growingio-autotracker-core = { module = "com.growingio.android:autotracker-core", version.ref = "growingio" }
+growingio-tracker = { module = "com.github.growingio.growingio-sdk-android-autotracker:tracker", version.ref = "growingio" }
+growingio-autotracker = { module = "com.github.growingio.growingio-sdk-android-autotracker:autotracker", version.ref = "growingio" }
+growingio-tracker-core = { module = "com.github.growingio.growingio-sdk-android-autotracker:tracker-core", version.ref = "growingio" }
+growingio-autotracker-core = { module = "com.github.growingio.growingio-sdk-android-autotracker:autotracker-core", version.ref = "growingio" }
 # compiler
-growingio-annotation = { module = "com.growingio.android:annotation", version.ref = "growingio" }
-growingio-compiler = { module = "com.growingio.android:compiler", version.ref = "growingio" }
+growingio-annotation = { module = "com.github.growingio.growingio-sdk-android-autotracker:annotation", version.ref = "growingio" }
+growingio-compiler = { module = "com.github.growingio.growingio-sdk-android-autotracker:compiler", version.ref = "growingio" }
 # modules
-growingio-hybrid = { module = "com.growingio.android:hybrid", version.ref = "growingio" }
-growingio-okhttp3 = { module = "com.growingio.android:okhttp3", version.ref = "growingio" }
-growingio-urlconnection = { module = "com.growingio.android:urlconnection", version.ref = "growingio" }
-growingio-database = { module = "com.growingio.android:database", version.ref = "growingio" }
-growingio-debugger = { module = "com.growingio.android:debugger", version.ref = "growingio" }
-growingio-circler = { module = "com.growingio.android:circler", version.ref = "growingio" }
-growingio-json = { module = "com.growingio.android:json", version.ref = "growingio" }
-growingio-protobuf = { module = "com.growingio.android:protobuf", version.ref = "growingio" }
-growingio-compose = { module = "com.growingio.android:compose", version.ref = "growingio" }
-growingio-encoder = { module = "com.growingio.android:encoder", version.ref = "growingio" }
-growingio-oaid = { module = "com.growingio.android:oaid", version.ref = "growingio" }
-growingio-ads = { module = "com.growingio.android:ads", version.ref = "growingio" }
-growingio-abtest = { module = "com.growingio.android:abtest", version.ref = "growingio" }
-growingio-flutter = { module = "com.growingio.android:flutter", version.ref = "growingio" }
-growingio-apm = { module = "com.growingio.android:apm", version.ref = "growingio" }
+growingio-hybrid = { module = "com.github.growingio.growingio-sdk-android-autotracker:hybrid", version.ref = "growingio" }
+growingio-okhttp3 = { module = "com.github.growingio.growingio-sdk-android-autotracker:okhttp3", version.ref = "growingio" }
+growingio-urlconnection = { module = "com.github.growingio.growingio-sdk-android-autotracker:urlconnection", version.ref = "growingio" }
+growingio-database = { module = "com.github.growingio.growingio-sdk-android-autotracker:database", version.ref = "growingio" }
+growingio-debugger = { module = "com.github.growingio.growingio-sdk-android-autotracker:debugger", version.ref = "growingio" }
+growingio-circler = { module = "com.github.growingio.growingio-sdk-android-autotracker:circler", version.ref = "growingio" }
+growingio-json = { module = "com.github.growingio.growingio-sdk-android-autotracker:json", version.ref = "growingio" }
+growingio-protobuf = { module = "com.github.growingio.growingio-sdk-android-autotracker:protobuf", version.ref = "growingio" }
+growingio-compose = { module = "com.github.growingio.growingio-sdk-android-autotracker:compose", version.ref = "growingio" }
+growingio-encoder = { module = "com.github.growingio.growingio-sdk-android-autotracker:encoder", version.ref = "growingio" }
+growingio-oaid = { module = "com.github.growingio.growingio-sdk-android-autotracker:oaid", version.ref = "growingio" }
+growingio-ads = { module = "com.github.growingio.growingio-sdk-android-autotracker:ads", version.ref = "growingio" }
+growingio-abtest = { module = "com.github.growingio.growingio-sdk-android-autotracker:abtest", version.ref = "growingio" }
+growingio-flutter = { module = "com.github.growingio.growingio-sdk-android-autotracker:flutter", version.ref = "growingio" }
+growingio-apm = { module = "com.github.growingio.growingio-sdk-android-autotracker:apm", version.ref = "growingio" }
 
 accompanist-flowlayout = { module = "com.google.accompanist:accompanist-flowlayout", version.ref = "accompanist" }
 accompanist-insets = { module = "com.google.accompanist:accompanist-insets", version.ref = "accompanist" }
