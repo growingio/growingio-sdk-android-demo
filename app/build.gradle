@@ -108,6 +108,7 @@ android {
 
 growingAutotracker {
     logEnabled false
+    skipDependencyCheck true
     excludePackages "com.growingio.demo.ui.widgets.LogcatView", "androidx.navigation.fragment.NavHostFragment"
 
     giokit {
